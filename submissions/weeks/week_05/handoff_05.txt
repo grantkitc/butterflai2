@@ -1,0 +1,6 @@
+My assistant forgot its directive so it didn't create a handoff. We discussed tensors in PyTorch, the reason we use float64 and float32 both, perceptrons and neural fields, and made the predictions for 
+  in-sample score change, held out sample score change, conditioning winner, and stopping leak value. I thought the in-sample score should go up because the model was more flexible and could fit closer to it,
+  the held-out score would hopefully also increase, since our model is more nuanced and (we hope) captures more of the physical reality, the concatenation to win conditioning because of the flexibility,
+and that stopping training at the epoch the scored wing happens to like best will get us maybe 10 nats per hemicycle-year over an honest budget, because it should be pretty significant but it 
+isn't like a huge data leak or anything. I turned out to be a little wrong about some of those, but that's okay. Once I realized Gemini wasn't going to remember the tutor directives very well, I just used it for
+  implementation-related questions instead of going through the programmed discussions because I wasn't getting much out of them. This week was a lot of debugging but I still felt like it improved my Python skills at the very least.
